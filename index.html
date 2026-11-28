@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Thirupu koodai — Shop Like a Billionaire</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Promo Strip -->
+  <div class="promo-strip" id="top">
+    <span>FREE SHIPPING ON ALL ORDERS</span>
+    <span class="promo-sep">&bull;</span>
+    <span>LIGHTNING DEALS LIVE</span>
+    <span class="promo-sep">&bull;</span>
+    <span>90-DAY PRICE ADJUSTMENT</span>
+  </div>
+
+  <!-- Marketplace Header -->
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand-wrap">
+        <span class="brand-badge">thirupu koodai</span>
+      </div>
+
+      <div class="search-bar-mock" aria-hidden="true">
+        <span class="search-placeholder">Search notebooks, pen sets, desk deals...</span>
+        <span class="search-btn-mock">Search</span>
+      </div>
+
+      <a href="#order-summary" class="topbar-cart" aria-label="Jump to order summary">
+        <span class="cart-icon" aria-hidden="true">&#128722;</span>
+        <span>Cart</span>
+        <span class="cart-badge" id="topbar-cart-count">0</span>
+      </a>
+    </div>
+  </header>
+
+  <main class="page-shell">
+    <!-- Deal Banner -->
+    <section class="deal-banner" aria-labelledby="hero-heading">
+      <div class="deal-banner-left">
+        <span class="deal-pill">FLASH SALE</span>
+        <h1 id="hero-heading">Thirupu koodai Deals</h1>
+        <p class="hero-subtitle">Grab everyday desk essentials at factory-direct prices.</p>
+      </div>
+      <div class="deal-banner-right" aria-hidden="true">
+        <span class="deal-stat">24h Dispatch</span>
+        <span class="deal-stat">Free Returns</span>
+      </div>
+    </section>
+
+    <div class="layout-grid">
+      <!-- Left Column: Product Grid -->
+      <section class="collection" aria-labelledby="products-heading">
+        <div class="collection-header">
+          <h2 id="products-heading">Lightning Deals</h2>
+          <span class="collection-note">Limited-time desk picks</span>
+        </div>
+
+        <ul class="product-list">
+          <li class="product-item">
+            <div class="product-thumb" aria-hidden="true">
+              <span class="thumb-deal-tag">HOT DEAL</span>
+              <svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect x="26" y="16" width="68" height="88" rx="8" fill="#1e293b" />
+                <rect x="34" y="16" width="8" height="88" fill="#7c3aed" />
+                <rect x="50" y="34" width="32" height="6" rx="3" fill="#ffffff" opacity="0.9" />
+                <rect x="50" y="46" width="22" height="4" rx="2" fill="#ffffff" opacity="0.5" />
+              </svg>
+            </div>
+            <div class="product-body">
+              <div class="tag-row">
+                <span class="tag-lightning">Lightning Deal</span>
+                <span class="tag-shipping">Free shipping</span>
+              </div>
+              <h3 class="product-name">Notebook</h3>
+              <p class="product-desc">160-page lay-flat stitched notebook with thick cream pages.</p>
+              <div class="rating-row" aria-hidden="true">
+                <span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                <span class="sold-count">2.4k+ sold</span>
+              </div>
+              <div class="price-row">
+                <span class="product-price">₹12.50</span>
+                <span class="price-tag-off">Best Seller</span>
+              </div>
+              <button
+                type="button"
+                class="btn btn-orange"
+                data-testid="add-notebook"
+                data-product-id="notebook"
+              >
+                Add Notebook
+              </button>
+            </div>
+          </li>
+
+          <li class="product-item">
+            <div class="product-thumb" aria-hidden="true">
+              <span class="thumb-deal-tag">TOP PICK</span>
+              <svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect x="36" y="20" width="10" height="74" rx="5" fill="#1e293b" />
+                <polygon points="36,94 46,94 41,106" fill="#7c3aed" />
+                <rect x="55" y="16" width="10" height="78" rx="5" fill="#334155" />
+                <polygon points="55,94 65,94 60,106" fill="#7c3aed" />
+                <rect x="74" y="24" width="10" height="70" rx="5" fill="#1e293b" />
+                <polygon points="74,94 84,94 79,106" fill="#7c3aed" />
+              </svg>
+            </div>
+            <div class="product-body">
+              <div class="tag-row">
+                <span class="tag-lightning">Top Rated</span>
+                <span class="tag-shipping">Free shipping</span>
+              </div>
+              <h3 class="product-name">Pen Set</h3>
+              <p class="product-desc">Pack of 3 smooth 0.5mm archival fine-point gel pens.</p>
+              <div class="rating-row" aria-hidden="true">
+                <span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                <span class="sold-count">1.8k+ sold</span>
+              </div>
+              <div class="price-row">
+                <span class="product-price">₹7.25</span>
+                <span class="price-tag-off">Value Pack</span>
+              </div>
+              <button
+                type="button"
+                class="btn btn-orange"
+                data-testid="add-pen-set"
+                data-product-id="pen-set"
+              >
+                Add Pen Set
+              </button>
+            </div>
+          </li>
+        </ul>
+      </section>
+
+      <!-- Right Column: Cart & Checkout Card -->
+      <aside class="summary-column" id="order-summary" aria-labelledby="cart-heading">
+        <div class="summary-card">
+          <div class="summary-header">
+            <h2 id="cart-heading">Order Summary</h2>
+            <span class="items-pill" id="summary-items-pill">0 items</span>
+          </div>
+
+          <div
+            id="cart-error"
+            class="error-message"
+            data-testid="cart-error"
+            role="alert"
+            aria-live="assertive"
+            hidden
+          ></div>
+
+          <div id="empty-cart-message" class="empty-state">
+            <p class="empty-title">Your cart is empty</p>
+            <p class="empty-sub">Tap "Add" on any deal to fill your basket.</p>
+          </div>
+
+          <div id="cart-table-wrapper" hidden>
+            <table class="cart-table">
+              <thead>
+                <tr>
+                  <th scope="col">Item</th>
+                  <th scope="col">Qty</th>
+                  <th scope="col">Total</th>
+                  <th scope="col"><span class="sr-only">Action</span></th>
+                </tr>
+              </thead>
+              <tbody id="cart-items" data-testid="cart-items"></tbody>
+            </table>
+          </div>
+
+          <div class="totals-breakdown">
+            <div class="breakdown-row">
+              <span>Shipping</span>
+              <span class="free-tag">FREE</span>
+            </div>
+            <div class="order-total-row">
+              <span>Order Total</span>
+              <strong id="order-total" class="order-total-value" data-testid="order-total">₹0.00</strong>
+            </div>
+          </div>
+
+          <div class="checkout-divider"></div>
+
+          <section aria-labelledby="checkout-heading">
+            <div class="checkout-header-row">
+              <h3 id="checkout-heading">Express Checkout</h3>
+              <span class="no-account-note">Guest checkout</span>
+            </div>
+
+            <form id="checkout-form" novalidate>
+              <div class="form-group">
+                <label for="customer-name">Customer Name <span aria-hidden="true">*</span></label>
+                <input
+                  type="text"
+                  id="customer-name"
+                  name="customerName"
+                  data-testid="name-input"
+                  autocomplete="name"
+                  placeholder="Enter your full name"
+                  aria-required="true"
+                  aria-invalid="false"
+                  aria-describedby="name-error"
+                >
+                <div
+                  id="name-error"
+                  class="error-message"
+                  data-testid="name-error"
+                  role="alert"
+                  aria-live="assertive"
+                  hidden
+                ></div>
+              </div>
+
+              <button
+                type="submit"
+                id="place-order-btn"
+                class="btn btn-orange btn-checkout"
+                data-testid="place-order"
+              >
+                Place Order
+              </button>
+              <p class="demo-note">Safe &amp; Secure Demo Checkout &bull; No payment taken</p>
+            </form>
+          </section>
+
+          <section
+            id="confirmation-panel"
+            class="confirmation-card"
+            data-testid="confirmation-panel"
+            aria-live="polite"
+            aria-labelledby="confirmation-heading"
+            hidden
+          >
+            <h3 id="confirmation-heading">Order Confirmed!</h3>
+            <p>Thank you, <strong id="confirmation-name" data-testid="confirmation-name"></strong>!</p>
+            <p>Order Total: <strong id="confirmation-total" data-testid="confirmation-total"></strong></p>
+            <p>Order Reference: <code id="order-reference" data-testid="order-reference"></code></p>
+          </section>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span class="footer-brand">thirupu koodai</span>
+      <span class="footer-meta">India &middot; INR (₹) &middot; <a href="#top">Back to top</a></span>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
